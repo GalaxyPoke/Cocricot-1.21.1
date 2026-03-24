@@ -1,0 +1,34 @@
+{
+  "values": [
+    "minecraft:dirt",
+    "minecraft:grass_block",
+    "minecraft:podzol",
+    "minecraft:coarse_dirt",
+    "minecraft:mycelium",
+    "minecraft:rooted_dirt",
+    "minecraft:moss_block",
+    "minecraft:mud",
+    "minecraft:muddy_mangrove_roots",
+
+    "cocricot:planter_wood",
+    "cocricot:planter_wood_modern",
+    "cocricot:planter_brick_white",
+    "cocricot:planter_brick_brown",
+    "cocricot:planter_brick_orange",
+    "cocricot:planter_brick_red",
+    "cocricot:planter_stone_white",
+    "cocricot:planter_stone_sand",
+    "cocricot:planter_stone",
+    "cocricot:planter_modern_white",
+    "cocricot:planter_modern_gray",
+    "cocricot:planter_modern_black",
+    "cocricot:planter_modern_leg_white",
+    "cocricot:planter_modern_leg_black",
+    "cocricot:planter_nordic_white",
+    "cocricot:planter_nordic_gray",
+    "cocricot:planter_nordic_black",
+    "cocricot:flowerpot_antique_white",
+    "cocricot:flowerpot_antique_sandstone",
+    "cocricot:flowerpot_antique_black"
+  ]
+}

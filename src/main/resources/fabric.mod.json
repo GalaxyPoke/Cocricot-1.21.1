@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "cocricot",
+  "version": "${version}",
+  "name": "cocricotMOD",
+  "description": "Enjoy cocricot! Ported to 1.21.1",
+  "authors": [
+    "Kiko"
+  ],
+  "contact": {
+    "homepage": "https://cocricot.pics/"
+  },
+  "license": "copyright",
+  "icon": "assets/cocricot/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "kiko.cocricot.Cocricot"
+    ],
+    "client": [
+      "kiko.cocricot.CocricotClient"
+    ]
+  },
+  "mixins": [
+    "cocricot.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

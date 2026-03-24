@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "cocricot:shelf_book_classic_white_empty_vslab",
+    "cocricot:shelf_book_classic_white_vslab",
+    "cocricot:shelf_book_classic_bleached_vslab",
+    "cocricot:shelf_book_classic_bleached_empty_vslab",
+    "cocricot:shelf_book_classic_brown_vslab",
+    "cocricot:shelf_book_classic_brown_empty_vslab",
+    "cocricot:shelf_book_classic_black_vslab",
+    "cocricot:shelf_book_classic_black_empty_vslab"
+  ]
+}

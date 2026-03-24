@@ -1,0 +1,29 @@
+# Build outputs
+build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Original JARs and decompiler
+cfr-0.152.jar
+cocricotMOD-1.20.4fabric-snapshot-1.1.0.jar
+gradle-8.8-bin.zip
+
+# Decompiled source and temp files
+decompiled/
+jar_contents/
+gradle-temp/
+
+# Build logs
+build_*.txt
+first_errors.txt
+
+# Resource packs (too large for git, distribute separately)
+cocricot_for1.20.4_v1.1/
+cocricot_forMOD-1.20.4-snapshot1.1.1/
+
+# Windsurf
+.windsurfrules

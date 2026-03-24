@@ -1,0 +1,27 @@
+{
+  "values": [
+    "minecraft:ladder",
+    "minecraft:vine",
+    "minecraft:scaffolding",
+    "minecraft:weeping_vines",
+    "minecraft:weeping_vines_plant",
+    "minecraft:twisting_vines",
+    "minecraft:twisting_vines_plant",
+    "minecraft:cave_vines",
+    "minecraft:cave_vines_plant",
+
+    "cocricot:ladder_iron_white",
+    "cocricot:ladder_iron_black",
+    "cocricot:ladder_wood_white",
+    "cocricot:ladder_wood_bleached",
+    "cocricot:ladder_wood_clear",
+    "cocricot:ladder_wood_natural",
+    "cocricot:ladder_wood_brown",
+    "cocricot:ladder_wood_dark",
+    "cocricot:ladder_wood_black",
+    "cocricot:ladder_rope",
+    "cocricot:ladder_rope_wood",
+    "cocricot:ladder_log",
+    "cocricot:ladder_iron_silver"
+  ]
+}

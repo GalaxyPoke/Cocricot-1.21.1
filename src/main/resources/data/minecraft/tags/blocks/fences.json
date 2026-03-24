@@ -1,0 +1,25 @@
+{
+  "values": [
+    "#minecraft:wooden_fences",
+    "minecraft:nether_brick_fence",
+    "cocricot:fence_iron_simple_white",
+    "cocricot:fence_iron_simple_black",
+    "cocricot:fence_iron_classic_white",
+    "cocricot:fence_iron_classic_black",
+    "cocricot:fence_iron_paris_white",
+    "cocricot:fence_iron_paris_black",
+    "cocricot:fence_iron_victorian_white",
+    "cocricot:fence_iron_victorian_red",
+    "cocricot:fence_iron_victorian_blue",
+    "cocricot:fence_iron_victorian_black",
+    "cocricot:fence_wood_simple_white",
+    "cocricot:fence_wood_simple_bleached",
+    "cocricot:fence_wood_simple_brown",
+    "cocricot:fence_wood_simple_dark",
+    "cocricot:fence_wood_simple_red",
+    "cocricot:fence_wood_simple_blue",
+    "cocricot:fence_iron_chain_silver",
+    "cocricot:fence_iron_chain_white",
+    "cocricot:fence_iron_chain_black"
+  ]
+}
